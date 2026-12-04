@@ -1,0 +1,21 @@
+{
+  "name": "pokegotchi",
+  "version": "1.0.0",
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "expo": "~58.1.1",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-paper": "^5.15.5",
+    "react-native-safe-area-context": "~5.11.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "private": true
+}
